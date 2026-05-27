@@ -1,1 +1,4 @@
-# internship-DA3
+# Predictive Analytics Project
+Run:
+pip install -r requirements.txt
+streamlit run app.py
